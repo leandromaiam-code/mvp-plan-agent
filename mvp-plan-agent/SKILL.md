@@ -1,9 +1,9 @@
 ---
-name: especificacao-de-produto
+name: mvp-plan-agent
 description: Use quando a pessoa quiser transformar uma ideia de produto digital (app, site, sistema, SaaS, automação) numa especificação técnica pronta para o Claude Code construir. Frases que disparam: "especificação do produto", "descrever meu produto", "quero tirar minha ideia de app do papel", "quero criar um MVP", "escopo do MVP", "documento de requisitos", "PRD", "o que o Claude precisa saber para construir", "começar meu produto do zero". Use também quando a pessoa quiser planejar um produto novo antes de começar o código. Não use para planejar uma funcionalidade num projeto que já existe.
 ---
 
-# Especificação de produto
+# mvp-plan-agent
 
 Transforma uma ideia em uma especificação clara, que qualquer pessoa entende e que o Claude Code consegue seguir para construir o produto em etapas.
 
