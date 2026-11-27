@@ -33,3 +33,9 @@ Claude asks short questions about the problem, the audience, the MVP, the screen
 3. Peça, por exemplo: *"Quero criar um app de agendamento para estúdios de pilates. Me ajuda a fazer a especificação do produto?"*
    Ou chame direto: `/mvp-plan-agent`.
 4. Responda às perguntas. Se não souber alguma, diga "pula". No final você terá `docs/ESPECIFICACAO.md`, pronto para pedir: *"Construa a Etapa 0 seguindo a especificação."*
+
+## License
+
+You may use this skill, including in your own or your company's commercial projects, and modify it for your own use. You may not resell, sublicense, redistribute or publish it, original or modified, alone or in a bundle, in any marketplace or repository. The documents you generate with it are yours. Provided as is, without warranty. Full terms in [LICENSE](LICENSE).
+
+**Licença (resumo em português):** você pode usar a skill, inclusive em projetos comerciais seus ou da sua empresa, e modificá-la para uso próprio. Não pode revender, sublicenciar, redistribuir nem publicar a skill (original ou modificada), sozinha ou em pacote, em nenhum marketplace ou repositório. Os documentos que você gerar com ela são seus. Sem garantia. Termos completos (em inglês) em [LICENSE](LICENSE).
