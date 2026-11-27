@@ -39,3 +39,9 @@ Claude asks short questions about the problem, the audience, the MVP, the screen
 You may use this skill, including in your own or your company's commercial projects, and modify it for your own use. You may not resell, sublicense, redistribute or publish it, original or modified, alone or in a bundle, in any marketplace or repository. The documents you generate with it are yours. Provided as is, without warranty. Full terms in [LICENSE](LICENSE).
 
 **Licença (resumo em português):** você pode usar a skill, inclusive em projetos comerciais seus ou da sua empresa, e modificá-la para uso próprio. Não pode revender, sublicenciar, redistribuir nem publicar a skill (original ou modificada), sozinha ou em pacote, em nenhum marketplace ou repositório. Os documentos que você gerar com ela são seus. Sem garantia. Termos completos (em inglês) em [LICENSE](LICENSE).
+
+## Support / Suporte
+
+Questions or problems: leandro@veriddan.com
+
+Dúvidas ou problemas: leandro@veriddan.com
