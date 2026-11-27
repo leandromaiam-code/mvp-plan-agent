@@ -50,6 +50,8 @@
 ## 10. Tecnologia
 [Escolha e motivo em uma linha.]
 
+**Onde vai rodar e contas que a pessoa precisa criar:** [ex.: hospedagem, banco de dados; com custo estimado ou "grátis no início"]
+
 ## 11. Roadmap
 | Etapa | Entrega | Como testar | Não faz |
 |---|---|---|---|

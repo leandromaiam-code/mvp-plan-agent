@@ -6,8 +6,8 @@ O Claude faz perguntas curtas sobre o problema, o público, o MVP, as telas e os
 
 ## Como usar
 
-1. Baixe este repositório e copie a pasta `especificacao-de-produto` (com o `SKILL.md` e o `modelo-especificacao.md`) para:
-   - `~/.claude/skills/` para usar em qualquer projeto; ou
+1. Baixe este repositório (botão verde **Code** → **Download ZIP**), descompacte e copie a pasta `especificacao-de-produto` (com o `SKILL.md` e o `modelo-especificacao.md`) para:
+   - `~/.claude/skills/` para usar em qualquer projeto (no Windows: `C:\Users\<seu usuário>\.claude\skills\`; crie a pasta se não existir); ou
    - `.claude/skills/` dentro da pasta do seu projeto, para usar só nele.
 2. Abra o Claude Code na pasta do projeto.
 3. Peça, por exemplo: *"Quero criar um app de agendamento para estúdios de pilates. Me ajuda a fazer a especificação do produto?"*
