@@ -1,6 +1,6 @@
 ---
 name: mvp-plan-agent
-description: Use when someone wants to turn a digital product idea (app, website, system, SaaS, automation) into a clear specification that Claude Code can build from. Works in English and Portuguese. Trigger phrases - English - "product spec", "describe my product", "turn my app idea into reality", "I want to build an MVP", "MVP scope", "requirements document", "PRD", "what does Claude need to know to build this", "start my product from scratch". Portuguese - "especificação do produto", "descrever meu produto", "quero tirar minha ideia de app do papel", "quero criar um MVP", "escopo do MVP", "documento de requisitos", "o que o Claude precisa saber para construir", "começar meu produto do zero". Also use when someone wants to plan a new product before writing code. Do not use to plan a feature in an existing project.
+description: Use when someone wants to turn a digital product idea (app, website, system, SaaS, automation) into a clear specification that Claude Code can build from. Works in English and Portuguese. Trigger phrases (English) "product spec", "describe my product", "turn my app idea into reality", "I want to build an MVP", "MVP scope", "requirements document", "PRD", "what does Claude need to know to build this", "start my product from scratch". Trigger phrases (Portuguese) "especificação do produto", "descrever meu produto", "quero tirar minha ideia de app do papel", "quero criar um MVP", "escopo do MVP", "documento de requisitos", "o que o Claude precisa saber para construir", "começar meu produto do zero". Also use when someone wants to plan a new product before writing code. Do not use to plan a feature in an existing project.
 ---
 
 # mvp-plan-agent
@@ -12,24 +12,26 @@ The person may not be technical. Speak plainly, no jargon; when a technical term
 ## Language
 
 - Talk and write the spec in the language the person writes in: English or Portuguese.
-- If you can't tell (for example, the first message is only `/mvp-plan-agent`), ask once: "English or Portuguese? / Inglês ou português?" Then keep that language for the whole conversation and the file.
+- If you can't tell (for example, the first message is only `/mvp-plan-agent`), ask once: "English or Portuguese? / Inglês ou português?" If they write in another language, ask once which of the two they prefer.
+- Keep that language for the whole conversation and the file. If they switch language midway, follow them and confirm the file language before saving.
 - English: use `spec-template.md` and write `docs/SPEC.md`.
 - Portuguese: use `modelo-especificacao.md` and write `docs/ESPECIFICACAO.md`.
 - Both templates are in the same folder as this SKILL.md. The question blocks below are written in English; in Portuguese, ask them naturally in Portuguese, never as a literal translation.
+- Section names in Portuguese: Open questions = "Perguntas em aberto", Decision log = "Histórico de decisões", Non-negotiable rules = "Regras que não podem ser quebradas", Roadmap = "Roadmap".
 
 ## How to run it
 
-1. **Ask for the idea in one sentence.** "In one sentence: what does your product do, and for whom?"
-2. **Ask the questions in blocks**, at most 3 questions at a time, in the order below.
-   - Blocks 1, 4 and 5 are required. In the others, propose an answer based on what you've heard so far and just ask for the OK.
-   - If the person doesn't know, suggest a reasonable answer and ask if you can go with it. Never stall the conversation for lack of an answer.
-   - The person can say "skip" ("pula") at any time. In blocks 1, 4 and 5, suggest an answer and ask for the OK; the item only goes to "Open questions" if they turn the suggestion down. In the other blocks, a skipped item goes straight to "Open questions".
-3. **Write down only what the person said or approved.** Don't invent numbers, names, prices or integrations.
-4. **Write the file** by reading the template for the chosen language and filling in every section. Build the Roadmap section from "Roadmap in stages" below, with deliverables specific to this product.
+1. **Get the idea in one sentence.** If the person already described it, restate it in one sentence and ask for the OK; otherwise ask: "In one sentence: what does your product do, and for whom?"
+2. **Ask the questions in blocks**, in the order below, at most 3 questions at a time (split a block if it has more).
+   - Blocks 1, 4 and 5 must be asked. In the others, propose an answer based on what you've heard so far and just ask for the OK.
+   - If the person doesn't know or says "skip" ("pula"), suggest a reasonable answer and ask for the OK. If they turn it down, the item goes to "Open questions". Never stall the conversation.
+3. **Write down only what the person said or approved**, including suggestions they accepted. Never add numbers, names, prices or integrations they haven't seen and approved. Cost estimates are allowed only in Technology, marked as estimates.
+4. **Write the file** by reading the template for the chosen language and filling in every section. If a section has nothing, write "None for now" ("Nada por enquanto"). Build the Roadmap section from "Roadmap in stages" below, with deliverables specific to this product.
    - Before saving, say what the current folder is and ask if it's the project folder. If they don't have one yet, suggest creating a folder named after the product and saving there.
    - Create the `docs/` folder if it doesn't exist.
    - If the spec file already exists, read it and ask whether they want to update it (recording the change in the Decision log) or start a new one. Never overwrite without asking.
 5. **Show a summary** of 5 to 8 lines and ask if they want to adjust anything before building starts.
+6. **Offer to link the spec**, so future Claude Code sessions find it: ask if you can add one line to the project's `CLAUDE.md` (create it if missing): "Product spec: docs/SPEC.md — follow its Roadmap one stage at a time." (Portuguese: "Especificação do produto: docs/ESPECIFICACAO.md — siga o Roadmap uma etapa por vez.") Only with their OK.
 
 ## Question blocks
 
@@ -44,11 +46,11 @@ The person may not be technical. Speak plainly, no jargon; when a technical term
 - How does the product make money? (subscription, pay per use, free with a paid plan, one-time purchase)
 - For each assumption: how can you test it quickly and cheaply?
 
-**3. Rules that can't be broken**
+**3. Non-negotiable rules**
 These are limits that hold for any version of the product. Propose the ones that apply, each explained in plain language, and ask for the OK. Examples:
 - Nothing is sent to the end customer (email, message, charge) without a person confirming it.
 - Each customer only sees their own data.
-- No data is ever really deleted; it's only marked as removed, so it can be recovered.
+- Deleting something first marks it as removed, so it can be recovered; it's only erased for good when the owner of the data asks for it.
 - Passwords and access keys are never written in the code.
 - Money amounts are stored without rounding (in cents), so the math is never wrong.
 - Everything the user types is checked before it's saved.
@@ -71,14 +73,15 @@ These are limits that hold for any version of the product. Propose the ones that
 - Does it need to talk to any service? (payments, email, WhatsApp, calendar, spreadsheet, AI)
 - For each one: essential for the MVP, or can it come later?
 
-**8. Technology** (only if the person has a preference; otherwise suggest something popular and simple and explain it in one line)
-- Say where the product will run and which accounts the person will need to create (e.g. hosting, database), with an estimated cost or "free to start".
+**8. Technology**
+- Do you already have a preference for technology or a place to run it? If not, suggest one popular, simple option, explain it in one line, and ask for the OK.
+- Say where it will run and which accounts the person will need to create (e.g. hosting, database), with an estimated cost or "free to start".
 
 ## Roadmap in stages
 
 Break the build into small stages, each with a deliverable that can be tested:
 
-- **Stage 0 — Foundation:** project created, login (if the product has user accounts), database (if it stores information), the rules that can't be broken already in the code.
+- **Stage 0 — Foundation:** project created, login (if the product has user accounts), database (if it stores information), and the non-negotiable rules already built in.
 - **Stage 1 — MVP core:** the one thing that must work well.
 - **Stage 2 — Complete the MVP:** the remaining screens and features in scope.
 - **Stage 3 — Ready for real users:** essential integrations, errors handled, copy reviewed, and the product published at an address other people can open (if it's web or an app).

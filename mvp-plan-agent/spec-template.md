@@ -2,7 +2,7 @@
 
 > Version 1 · [date]. Living document: update it when something changes.
 >
-> For whoever builds it: follow the Roadmap one stage at a time. The Rules in section 4 always apply. Items in Open questions don't go in without an answer. Something changed? Update this file and record it in the Decision log.
+> For whoever builds it: follow the Roadmap one stage at a time. The rules in section 4 always apply. Don't build anything listed under Open questions until it has an answer. Something changed? Update this file and record it in the Decision log.
 
 ## 1. One-sentence summary
 [What the product does and for whom.]
@@ -20,14 +20,14 @@
 - **How it makes money:** [...]
 - **How people will find it:** [...]
 
-## 4. Rules that can't be broken
+## 4. Non-negotiable rules
 1. [e.g. Nothing is sent to the end customer without a person confirming it.]
 2. [e.g. Each customer only sees their own data.]
 3. [e.g. Passwords and keys are never in the code.]
 
 ## 5. MVP scope
 - **Does:** [the one thing that must work well + the minimum around it]
-- **Doesn't do (on purpose):** [list]
+- **Out of scope (on purpose):** [list]
 - **Success =** [one clear number]
 
 ## 6. Users and permissions

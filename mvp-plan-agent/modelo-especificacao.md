@@ -2,7 +2,7 @@
 
 > Versão 1 · [data]. Documento vivo: atualize quando algo mudar.
 >
-> Para quem vai construir: siga o Roadmap uma etapa por vez. As Regras da seção 4 valem sempre. Itens das Perguntas em aberto não entram sem resposta. Mudou algo? Atualize este arquivo e registre no Histórico.
+> Para quem vai construir: siga o Roadmap uma etapa por vez. As Regras da seção 4 valem sempre. Itens das Perguntas em aberto não entram sem resposta. Mudou algo? Atualize este arquivo e registre no Histórico de decisões.
 
 ## 1. Resumo em uma frase
 [O que o produto faz e para quem.]
